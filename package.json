@@ -1,0 +1,11 @@
+{
+  "name": "mesh-sentinel-public-service-sample",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Intentionally drifted sample implementation evidence for a Mesh Sentinel coherence-review demo. Not production code.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "CC-BY-4.0"
+}
